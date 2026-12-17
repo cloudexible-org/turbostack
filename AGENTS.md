@@ -45,6 +45,7 @@ This document defines the core standards and automated workflows that any AI age
 * **Shadcn UI:** Use shadcn/ui components whenever possible for UI elements.
 * **Base UI Primitives:** Only use **Base UI** primitives for headless components. Do **not** use Radix UI primitives at all.
 * **Design System tokens:** Always use the CSS variables defined in `global.css` (e.g. `--color-primary`, `--radius-md`) for colors, spacing, and other design tokens. Do not hardcode raw values.
+* **Design references:** Before designing a new screen or flow, or redesigning one, look at how two or three popular apps solve the same problem with [Mobbin](https://mobbin.com/mcp), when your session has its tools. Borrow the structure and the interaction, not the look: build it from our own components and tokens. Never copy another app's branding, copy or images, and never commit its screenshots. Name the apps you drew on in the PR. Without the tools, say so in the PR and carry on.
 * **Biome:** Run `pnpm lint` and `pnpm format` (via Biome) before marking a task as complete to ensure the codebase remains clean.
 
 ## 7. Commit Standards
